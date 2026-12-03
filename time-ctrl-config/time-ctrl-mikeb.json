@@ -4,6 +4,6 @@
   "endHour": 22,
   "days": {
     "tue": { "dailyLimit": 120 },
-    "thu": { "dailyLimit": 120 }
+    "thu": { "dailyLimit": 70 }
   }
 }
