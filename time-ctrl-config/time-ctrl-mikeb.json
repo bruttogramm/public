@@ -1,7 +1,7 @@
 {
   "dailyLimit": 70,
   "startHour": 20,
-  "endHour": 21,
+  "endHour": 23,
   "days": {
     "tue": { "dailyLimit": 120 },
     "thu": { "dailyLimit": 120 },
