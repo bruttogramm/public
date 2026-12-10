@@ -1,10 +1,10 @@
 {
   "dailyLimit": 70,
-  "startHour": 20,
+  "startHour": 15,
   "endHour": 23,
   "days": {
     "tue": { "dailyLimit": 120 },
-    "thu": { "dailyLimit": 120 },
+    "thu": { "dailyLimit": 70 },
     "sat": { "dailyLimit": 70 }
   }
 }
