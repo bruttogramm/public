@@ -5,6 +5,6 @@
   "days": {
     "tue": { "dailyLimit": 120 },
     "thu": { "dailyLimit": 65 },
-    "sat": { "dailyLimit": 70 }
+    "sat": { "dailyLimit": 30 }
   }
 }
